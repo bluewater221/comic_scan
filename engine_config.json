@@ -1,0 +1,13 @@
+{
+  "translator": {
+    "translator": "sugoi",
+    "target_lang": "ENG"
+  },
+  "render": {
+    "renderer": "manga2eng"
+  },
+  "detector": {
+    "detector": "default",
+    "detection_size": 2048
+  }
+}

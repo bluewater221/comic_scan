@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pdf
+relationship-reversal-chapter-96/
+temp_work/
+JMTrans/
+manga-image-translator/
+.gemini/
+.agent/
+.agents/
+.DS_Store
+*.log
